@@ -1,0 +1,23 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database files (private user information)
+*.db
+*.sqlite
+*.sqlite3
+
+# Secret environment files
+.env
+.env.*
+
+# Virtual environment
+venv/
+.venv/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
