@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+.stApp {
+    background: linear-gradient(135deg, #f5f7ff, #eef2ff);
+}
+.block-container {
+    padding-top: 2rem;
+    max-width: 1150px;
+}
+h1 {
+    color: #243b80;
+    font-weight: 800;
+}
+h2, h3 {
+    color: #344b91;
+    font-weight: 700;
+}
+.stButton > button {
+    background: linear-gradient(90deg, #536dfe, #8055e8);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 0.65rem 1.3rem;
+    font-weight: 700;
+}
+.stButton > button:hover {
+    color: white;
+}
+[data-testid="stFileUploader"] {
+    background: white;
+    border: 2px dashed #a5b4fc;
+    border-radius: 15px;
+    padding: 15px;
+}
