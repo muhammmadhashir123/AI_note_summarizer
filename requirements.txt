@@ -1,0 +1,10 @@
+streamlit
+transformers==4.57.3
+torch
+sentencepiece
+pymupdf
+python-docx
+scikit-learn
+reportlab
+pandas
+requests
